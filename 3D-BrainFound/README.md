@@ -243,8 +243,7 @@ original EMA teacher network.
 Both checkpoints contain the same encoder architecture
 and can be used interchangeably by the loading API.
 
-Public download links are pending hosting and
-redistribution approval.
+
 
 Expected local file structure:
 
@@ -252,6 +251,29 @@ Expected local file structure:
 weights/
     brainfound_vit3d_medium_best.pth
     brainfound_vit3d_medium_final.pth
+```
+
+### Download pretrained weights
+
+The pretrained EMA teacher encoder weights are available on
+[Hugging Face](https://huggingface.co/Moonaucl/3D-BrainFound).
+
+| Checkpoint | Epoch | Download |
+|---|---:|---|
+| Best | 73 | [Download best weights](https://huggingface.co/Moonaucl/3D-BrainFound/resolve/main/brainfound_vit3d_medium_best.pth) |
+| Final | 100 | [Download final weights](https://huggingface.co/Moonaucl/3D-BrainFound/resolve/main/brainfound_vit3d_medium_final.pth) |
+
+Both checkpoints contain the pretrained ViT-3D Medium encoder
+with 105,924,720 parameters.
+
+Download using the Hugging Face CLI:
+
+```bash
+python -m pip install huggingface_hub
+
+mkdir -p weights
+
+hf download Moonaucl/3D-BrainFound brainfound_vit3d_medium_best.pth brainfound_vit3d_medium_final.pth --local-dir weights
 ```
 
 ### Checkpoint integrity
