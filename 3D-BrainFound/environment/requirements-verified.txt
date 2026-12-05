@@ -1,0 +1,23 @@
+# Versions observed in the functionally verified environment.
+# Clean installation compatibility remains to be tested.
+# Install PyTorch and torchvision separately.
+
+numpy==1.26.4
+timm==1.0.22
+dynamic-network-architectures==0.4.3
+einops==0.8.2
+
+SimpleITK==2.5.7
+nibabel==5.4.2
+batchgenerators==0.25.6
+blosc2==4.15.0
+acvl-utils==0.2.7
+
+scipy==1.17.1
+scikit-image==0.26.0
+pandas==3.0.6
+tifffile==2026.3.3
+
+loguru==0.8.0
+tqdm==4.70.1
+PyYAML==6.0.4

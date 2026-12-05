@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "3d-brainfound"
+version = "0.1.0"
+description = "A pretrained 3D brain MRI foundation model based on DINOv2"
+readme = {text = "3D-BrainFound: self-supervised volumetric brain MRI representation learning.", content-type = "text/plain"}
+requires-python = ">=3.11,<3.12"
+
+dependencies = [
+    "torch==2.5.1",
+    "torchvision==0.20.1",
+    "numpy==1.26.4",
+    "timm==1.0.22",
+    "dynamic-network-architectures==0.4.3",
+    "einops==0.8.2",
+    "SimpleITK==2.5.7",
+    "nibabel==5.4.2",
+    "batchgenerators==0.25.6",
+    "blosc2==4.15.0",
+    "acvl-utils==0.2.7",
+    "scipy==1.17.1",
+    "scikit-image==0.26.0",
+    "pandas==3.0.6",
+    "tifffile==2026.3.3",
+    "loguru==0.8.0",
+    "tqdm==4.70.1",
+    "PyYAML==6.0.4",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["brainfound*", "downstream*"]
+exclude = ["tests*"]

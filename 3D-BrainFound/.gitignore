@@ -1,0 +1,86 @@
+/.venv/
+/.venv-*/
+/environment/isambard-original-freeze.txt
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.tar.gz
+
+/data/
+/datasets/
+/results/
+/outputs/
+/logs/
+/runs/
+
+*.nii
+*.nii.gz
+*.npz
+*.npy
+*.log
+*.err
+slurm-*.out
+
+# BrainFound local data and training directories
+/brainfound_raw/
+/brainfound_preprocessed/
+/brainfound_results/
+
+# Local pretrained model weights
+/weights/
+tests/assets/*.local.json
+
+# Private datasets and experimental outputs
+/data/
+/datasets/
+/weights/
+/logs/
+/results/
+/outputs/
+/runs/
+/brainfound_raw/
+/brainfound_preprocessed/
+/brainfound_results/
+
+# Local environments
+/.venv/
+/.venv-*/
+
+# Private environment records
+/environment/isambard-original-freeze.txt
+/environment/install_isambard_original.sh
+
+# Local test manifests
+*.local.json
+
+# Model checkpoints and medical images
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.nii
+*.nii.gz
+*.b2nd
+*.npz
+
+# Python build artefacts
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+
+# Internal migration utilities
+/scripts/clean_ssl_dependencies.py
+/scripts/update_package_paths.py
+
+# Internal equivalence and dataset verification
+/tests/check_original_equivalence.py
+/tests/check_real_mri.py
