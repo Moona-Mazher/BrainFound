@@ -123,3 +123,12 @@ If you use BrainFound in your work, please cite:
   year={2026},
   publisher={Nature Publishing Group UK London}
 }
+## 3D-BrainFound
+
+3D-BrainFound is a volumetric brain MRI foundation model
+pretrained using DINOv2 on diverse 3D brain MRI datasets.
+
+The pretrained model weights, model specifications and
+feature extraction examples are available on Hugging Face:
+
+**[3D-BrainFound on Hugging Face](https://huggingface.co/Moonaucl/3D-BrainFound)**
